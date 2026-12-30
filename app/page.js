@@ -19,7 +19,7 @@ const projects = [
   {
     name: "Smart Study Planner", image: "dashboard.jpg", color: "#c7dfce",
     stack: "React · Express · MongoDB",
-    text: "A weekly dashboard that brings deadlines and revision together. Students can plan study sessions, pin notes and check what they remember with flashcards and quizzes.",
+    text: "I built a weekly planner for coursework and revision. Pick a day to see deadlines, start a focus timer, or review notes with flashcards and quizzes. The demo saves progress in your browser.",
     links: [["Live demo", "https://smart-study-planner-nu-lyart.vercel.app/"], ["GitHub", github + "/smart-study-planner"]]
   },
   {
